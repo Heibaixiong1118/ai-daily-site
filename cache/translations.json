@@ -416,5 +416,9 @@
   "GitHub Copilot in VS Code, November 2026 releases": "VS Code 中的 GitHub Copilot，2026 年 11 月发布",
   "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .": "本变更日志重点介绍了 2026 年 11 月期间发布的 VS Code v1.145、v1.146、v1.147 和 v1.148 的主要更新。博文《VS Code 中的 GitHub Copilot，2026 年 11 月版本》最初发布于 GitHub 博客。",
   "Repository code coverage view is now in public preview": "代码仓库代码覆盖率视图现已进入公开预览阶段",
-  "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor… The post Repository code coverage view is now in public preview appeared first on The GitHub Blog .": "GitHub代码质量现在为每个代码仓库提供了一个代码覆盖率视图，目前处于公开预览阶段。代码覆盖率衡量的是您的测试所执行的已报告源代码行的百分比。在您的代码仓库中……文章“代码仓库代码覆盖率视图现已进入公开预览阶段”最初发布于 GitHub 博客。"
+  "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor… The post Repository code coverage view is now in public preview appeared first on The GitHub Blog .": "GitHub代码质量现在为每个代码仓库提供了一个代码覆盖率视图，目前处于公开预览阶段。代码覆盖率衡量的是您的测试所执行的已报告源代码行的百分比。在您的代码仓库中……文章“代码仓库代码覆盖率视图现已进入公开预览阶段”最初发布于 GitHub 博客。",
+  "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,...": "麦肯锡公司预计，到2035年，全球太空经济将达到1.8万亿美元。随着天基应用和服务的发展壮大，……",
+  "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.": "Infisical是一个开源平台，用于保护密钥、证书、访问权限和AI代理。",
+  "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar": "适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理",
+  "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.": "用于运行和训练 LLM 和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
 }
