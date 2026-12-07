@@ -420,5 +420,9 @@
   "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand,...": "麦肯锡公司预计，到2035年，全球太空经济将达到1.8万亿美元。随着天基应用和服务的发展壮大，……",
   "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.": "Infisical是一个开源平台，用于保护密钥、证书、访问权限和AI代理。",
   "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar": "适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理",
-  "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.": "用于运行和训练 LLM 和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
+  "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.": "用于运行和训练 LLM 和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+  "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.": "在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。",
+  "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more": "无需训练的语言模型修改：移除审查、抑制胡言乱语、减少谄媚等",
+  "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。",
+  "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.": "由热门品牌设计系统进行的DESIGN.md文件分析合集。将一个文件拖入您的项目，让编码代理生成匹配的 UI。"
 }
