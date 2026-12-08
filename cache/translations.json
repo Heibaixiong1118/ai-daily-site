@@ -424,5 +424,10 @@
   "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.": "在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。",
   "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more": "无需训练的语言模型修改：移除审查、抑制胡言乱语、减少谄媚等",
   "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。",
-  "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.": "由热门品牌设计系统进行的DESIGN.md文件分析合集。将一个文件拖入您的项目，让编码代理生成匹配的 UI。"
+  "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.": "由热门品牌设计系统进行的DESIGN.md文件分析合集。将一个文件拖入您的项目，让编码代理生成匹配的 UI。",
+  "Build Tool-Calling Parsers in Rust with AI Agents": "使用 AI 代理在 Rust 中构建工具调用解析器",
+  "A tool call can arrive in pieces, an argument can be cut short, or model-specific markup can leak into the answer. A frontend parser turns that output, received...": "工具调用可能会分批到达，参数可能会被截断，或者特定于模型的标记可能会泄漏到答案中。前端解析器将收到的输出转换为……",
+  "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one": "代理技能：将任何流程、想法或问题设计成 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重构为一个工作区",
+  "Copilot Fusion: #1 among coding agents, at one-third the cost": "Copilot Fusion：编码代理中的佼佼者，成本仅为三分之一",
+  "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .": "Copilot Fusion 为代理编码任务的每个步骤选择模型、工作流程和推理工作。以下是我们构建Copilot Fusion的方式，以及它如何在Artificial Analysis编码代理索引中排名第一。文章《Copilot Fusion：编码代理排名第一，成本仅为三分之一》最初发布在GitHub博客上。"
 }
