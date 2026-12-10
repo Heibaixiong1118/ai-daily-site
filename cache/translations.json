@@ -448,5 +448,15 @@
   "Secure your repository in two minutes with gh secure": "使用 gh secure 在两分钟内保护您的代码仓库",
   "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .": "隆重推出 gh secure，这是一款免费的命令行扩展，可一次性启用公共仓库的核心安全设置。这篇题为“使用 gh secure 在两分钟内保护您的仓库”的文章最初发布在 GitHub 博客上。",
   "Secret scanning for GitHub Actions workflow logs is generally available": "针对GitHub Actions工作流日志的密钥扫描现已正式推出",
-  "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog .": "GitHub Actions工作流日志的密钥扫描警报现已正式推出。除了Actions已经应用的掩码功能外，它们还会标记工作流日志中暴露的支持的密钥。文章“GitHub Actions工作流日志的密钥扫描现已正式推出”最初发表于GitHub博客。"
+  "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog .": "GitHub Actions工作流日志的密钥扫描警报现已正式推出。除了Actions已经应用的掩码功能外，它们还会标记工作流日志中暴露的支持的密钥。文章“GitHub Actions工作流日志的密钥扫描现已正式推出”最初发表于GitHub博客。",
+  "How much water and electricity does AI use?": "人工智能消耗多少水和电？",
+  "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.": "一项新研究估算了回答 ChatGPT 和 Codex 查询所消耗的能源、水和排放量。了解研究结果、方法和局限性。",
+  "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.": "开源推理引擎，可将模型分散到您的 GPU、RAM 和 SSD 中，以便在日常使用的 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel，甚至仅 CPU。",
+  "Autonomous Hacking Agent for Red Team": "用于红队的自主黑客代理",
+  "Severity filters for GitHub Copilot code review": "GitHub Copilot 代码审核的严重性筛选条件",
+  "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog .": "现在，您可以使用新的仓库设置，选择GitHub Copilot代码评审在您的拉取请求中发布的评论严重程度。GitHub Copilot代码审核的“严重性”筛选条件文章最初发布于GitHub博客。",
+  "Creative coding from algoraves to quantum computing": "从算法派对到量子计算的创意编程",
+  "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .": "我们与计算艺术家兼开发者 Char Stiles 坐下来，讨论了不断学习而不自我设限意味着什么。这篇题为《从算法派对到量子计算的创意编程》的文章最初发布在 GitHub 博客上。",
+  "12 years of the GitHub Security Bug Bounty program": "GitHub 安全漏洞奖励计划 12 周年",
+  "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .": "2026年是我们漏洞奖励计划发生变化的一年。从我们有史以来最高的奖金到围绕我们最常合作的研究人员而重组的计划，让我们回顾一下我们共同取得的成就。文章《GitHub安全漏洞奖励计划12周年》最初发布在GitHub博客上。"
 }
