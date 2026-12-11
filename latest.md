@@ -1,171 +1,118 @@
-每日简报 · AI / 国内 / 世界 / 战争与冲突 · 2026-12-10
+每日简报 · AI / 国内 / 世界 / 战争与冲突 · 2026-12-11
 
 提醒：AIHOT 日报没有成功获取；本次仅显示官方直采内容，聚合站缺失不代表新闻缺失。
 
-1. [AI 官方直采][机器翻译] 使用 NVIDIA Health Validation 评估 AI 工厂中的 GPU 节点健康状况
-   在将工作负载分配给 GPU 节点或将已修复的节点重新投入使用之前，必须评估节点的健康状况。一个不健康的节点就可能……
-   筛选分：70.5/100 · 官方发布 · AI相关度6 · 信源位次2
-   原文标题：Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation
-   来源：NVIDIA Developer Blog · 12-09 02:23 · NVIDIA 官方技术博客 · 机器翻译
-   原文：https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/
+1. [AI 官方直采][机器翻译] 跨8个NVIDIA DGX Spark节点运行前沿级AI模型
+   人工智能开发人员不再只是运行单个模型--他们正在并行编排多个模型，链接推理调用，并进行实验……
+   筛选分：77.0/100 · 官方发布 · AI相关度10 · 信源位次3
+   原文标题：Running Frontier-Class AI Models Across 8 NVIDIA DGX Spark Nodes
+   来源：NVIDIA Developer Blog · 12-11 07:41 · NVIDIA 官方技术博客 · 机器翻译
+   原文：https://developer.nvidia.com/blog/running-frontier-class-ai-models-across-8-nvidia-dgx-spark-nodes/
 
-2. [AI 官方直采][机器翻译] 使用 NVIDIA Vera Rubin 和 NVIDIA Blackwell 上的 Amazon Ergo 扩展编码代理
-   长时间运行的编码任务需要代理跨源文件工作、查阅文档，并反复编辑和测试其更改。处理其中许多任务……
-   筛选分：69.0/100 · 官方发布 · AI相关度6 · 信源位次3
-   原文标题：Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell
-   来源：NVIDIA Developer Blog · 12-09 03:47 · NVIDIA 官方技术博客 · 机器翻译
-   原文：https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/
+2. [AI 官方直采][值得关注] Reconstructing molecular structures with AI
+   OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.
+   筛选分：66.5/100 · 官方发布 · AI相关度4 · 信源位次2
+   来源：OpenAI News · 12-10 16:00 · OpenAI 官方发布
+   原文：https://openai.com/index/reconstructing-molecular-structures-with-ai
 
-3. [AI 官方直采][机器翻译] Perplexity 通过 Codex 和 Daybreak 构建并保障 AI 搜索
-   了解 Perplexity 用户如何使用 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，以及其工程师如何使用 Codex 和 Daybreak 构建软件。
-   筛选分：68.0/100 · 官方发布 · AI相关度7 · 信源位次5
-   原文标题：Perplexity builds and secures AI search with Codex and Daybreak
-   来源：OpenAI News · 12-08 16:00 · OpenAI 官方发布 · 机器翻译
-   原文：https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
-
-4. [AI 官方直采][机器翻译] 人工智能消耗多少水和电？
-   一项新研究估算了回答 ChatGPT 和 Codex 查询所消耗的能源、水和排放量。了解研究结果、方法和局限性。
-   筛选分：67.0/100 · 官方发布 · AI相关度5 · 信源位次3
-   原文标题：How much water and electricity does AI use?
-   来源：OpenAI News · 12-09 17:00 · OpenAI 官方发布 · 机器翻译
-   原文：https://openai.com/index/how-much-water-and-electricity-does-ai-use
-
-5. [AI 官方直采][机器翻译] Millennium扩大了对OpenAI模型和专业知识的访问权限
-   根据一项多年期协议，Millennium 正在扩大对 ChatGPT 和 Codex 的访问权限。OpenAI工程师将继续与该投资公司的团队合作。
-   筛选分：66.5/100 · 官方发布 · AI相关度7 · 信源位次6
-   原文标题：Millennium expands access to OpenAI models and expertise
-   来源：OpenAI News · 12-08 13:00 · OpenAI 官方发布 · 机器翻译
-   原文：https://openai.com/index/millennium-expands-openai-access
-
-6. [AI 官方直采][机器翻译] NVIDIA 空间计算平台扩展了轨道上的计算能力，并加速了地理空间代理的发展
-   麦肯锡公司预计，到2035年，全球太空经济将达到1.8万亿美元。随着天基应用和服务的发展壮大，……
-   筛选分：65.5/100 · 官方发布 · AI相关度5 · 信源位次4
-   原文标题：NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents
-   来源：NVIDIA Developer Blog · 12-09 05:50 · NVIDIA 官方技术博客 · 机器翻译
-   原文：https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/
-
-7. [GitHub][今日热门][机器翻译] magnitudedev/magnitude
-   用途：开源推理引擎，可将模型分散到您的 GPU、RAM 和 SSD 中，以便在日常使用的 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel，甚至仅 CPU。 · 语言：Rust · 今日新增 1,598 stars
+3. [GitHub][今日热门][重要] langbot-app/LangBot
+   用途：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, S…
    筛选分：86.0/100 · 来源权重10 · 信源靠前 · 近时更新
-   来源：GitHub Trending · 12-10 08:31 · GitHub 今日趋势 · 机器翻译
+   来源：GitHub Trending · 12-11 08:30 · GitHub 今日趋势
+   原文：https://github.com/langbot-app/LangBot
+
+4. [GitHub][今日热门][机器翻译] magnitudedev/magnitude
+   用途：开源推理引擎，可将模型分散到您的 GPU、RAM 和 SSD 中，以便在日常使用的 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel，甚至仅 CPU。 · 语言：Rust · 今日新增 1,741 stars
+   筛选分：84.8/100 · 来源权重10 · 信源靠前 · 近时更新
+   来源：GitHub Trending · 12-11 08:30 · GitHub 今日趋势 · 机器翻译
    原文：https://github.com/magnitudedev/magnitude
 
-8. [GitHub][今日热门][机器翻译] BitterSecurity/Decepticon
-   用途：用于红队的自主黑客代理 · 语言：Python · 今日新增 601 stars
-   筛选分：84.8/100 · 来源权重10 · 信源靠前 · 近时更新
-   来源：GitHub Trending · 12-10 08:31 · GitHub 今日趋势 · 机器翻译
-   原文：https://github.com/BitterSecurity/Decepticon
-
-9. [GitHub][今日热门][机器翻译] unslothai/unsloth
-   用途：用于运行和训练 LLM 和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。 · 语言：Python · 今日新增 344 stars
+5. [GitHub][今日热门][重要] mksglu/context-mode
+   用途：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. · 语言：JavaScript · 今日新增…
    筛选分：83.6/100 · 来源权重10 · 信源靠前 · 近时更新
-   来源：GitHub Trending · 12-10 08:31 · GitHub 今日趋势 · 机器翻译
-   原文：https://github.com/unslothai/unsloth
+   来源：GitHub Trending · 12-11 08:30 · GitHub 今日趋势
+   原文：https://github.com/mksglu/context-mode
 
-10. [GitHub][近日关注][机器翻译] stablyai/orca
-   用途：Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。 · 语言：TypeScript · 本周新增 17,969 stars · 近30天Release资产下载 6,572,136
-   筛选分：83.3/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载6,572,136
-   来源：GitHub Weekly Trending · 12-10 08:31 · GitHub 本周趋势 · 机器翻译
+6. [GitHub][近日关注][机器翻译] stablyai/orca
+   用途：Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。 · 语言：TypeScript · 本周新增 18,651 stars · 近30天Release资产下载 9,002,754
+   筛选分：82.1/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载9,002,754
+   来源：GitHub Weekly Trending · 12-11 08:30 · GitHub 本周趋势 · 机器翻译
    原文：https://github.com/stablyai/orca
 
-11. [GitHub][下载最高][机器翻译] Niko1221/Strata
-   用途：在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。 · 语言：C++ · 本周新增 8,593 stars · 近30天Release资产下载 4,043,629
-   筛选分：84.5/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载4,043,629
-   来源：GitHub Weekly Trending · 12-10 08:31 · GitHub 本周趋势 · 机器翻译
+7. [GitHub][下载最高][机器翻译] Niko1221/Strata
+   用途：在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。 · 语言：C++ · 本周新增 9,398 stars · 近30天Release资产下载 4,437,225
+   筛选分：84.5/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载4,437,225
+   来源：GitHub Weekly Trending · 12-11 08:30 · GitHub 本周趋势 · 机器翻译
    原文：https://github.com/Niko1221/Strata
 
-12. [GitHub][官方更新][机器翻译] GitHub Copilot 代码审核的严重性筛选条件
-   现在，您可以使用新的仓库设置，选择GitHub Copilot代码评审在您的拉取请求中发布的评论严重程度。GitHub Copilot代码审核的“严重性”筛选条件文章最初发布于GitHub博客。
-   筛选分：83.2/100 · 来源权重9 · 信源靠前 · 近时更新
-   原文标题：Severity filters for GitHub Copilot code review
-   来源：GitHub Changelog · 12-10 06:36 · GitHub 官方更新日志 · 机器翻译
-   原文：https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/
+8. [GitHub][官方更新][重要] Issue statuses and repository boards preview improvements
+   Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback. The post Issue statuses and repository boards preview improvements appeared first on The GitHub Blog .
+   筛选分：82.7/100 · 来源权重9 · 信源靠前 · 近时更新
+   来源：GitHub Changelog · 12-11 03:43 · GitHub 官方更新日志
+   原文：https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/
 
-13. [GitHub][官方更新][机器翻译] 从算法派对到量子计算的创意编程
-   我们与计算艺术家兼开发者 Char Stiles 坐下来，讨论了不断学习而不自我设限意味着什么。这篇题为《从算法派对到量子计算的创意编程》的文章最初发布在 GitHub 博客上。
-   筛选分：80.0/100 · 来源权重8 · 信源靠前 · 近时更新
-   原文标题：Creative coding from algoraves to quantum computing
-   来源：GitHub Blog · 12-10 02:29 · GitHub 官方博客 · 机器翻译
-   原文：https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/
+9. [GitHub][官方更新][重要] Programmatic tool calling in GitHub Copilot
+   You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .
+   筛选分：81.5/100 · 来源权重9 · 信源靠前 · 近时更新
+   来源：GitHub Changelog · 12-11 03:34 · GitHub 官方更新日志
+   原文：https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/
 
-14. [GitHub][官方更新][机器翻译] GitHub 安全漏洞奖励计划 12 周年
-   2026年是我们漏洞奖励计划发生变化的一年。从我们有史以来最高的奖金到围绕我们最常合作的研究人员而重组的计划，让我们回顾一下我们共同取得的成就。文章《GitHub安全漏洞奖励计划12周年》最初发布在GitHub博客上。
-   筛选分：78.6/100 · 来源权重8 · 信源靠前 · 近时更新
-   原文标题：12 years of the GitHub Security Bug Bounty program
-   来源：GitHub Blog · 12-10 01:01 · GitHub 官方博客 · 机器翻译
-   原文：https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/
+10. [GitHub][官方更新][重要] Update on the May 2026 GitHub security incident
+   We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .
+   筛选分：80.6/100 · 来源权重8 · 信源靠前 · 近时更新
+   来源：GitHub Blog · 12-11 06:01 · GitHub 官方博客
+   原文：https://blog.github.com/security/update-on-the-may-2026-github-security-incident/
 
-15. [GitHub][官方更新][机器翻译] Dependabot 自托管 Runner 需要 Docker 23+
-   自2027年2月1日起，使用Docker的自托管Runner上的Dependabot更新将需要Docker Engine 23.0.0或更高版本（2023年2月发布）。如果您手动拉取Dependabot镜像以用于……文章《Dependabot自托管Runner将需要Docker 23+》最初发布于GitHub博客。
-   筛选分：77.9/100 · 来源权重9 · 信源靠前
-   原文标题：Dependabot self-hosted runners will require Docker 23+
-   来源：GitHub Changelog · 12-09 06:21 · GitHub 官方更新日志 · 机器翻译
-   原文：https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/
+11. [GitHub][官方更新][重要] Issue artifacts are now generally available
+   Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio… The post Issue artifacts are now generally available appeared first on The Git…
+   筛选分：80.1/100 · 来源权重9 · 信源靠前 · 近时更新
+   来源：GitHub Changelog · 12-11 02:37 · GitHub 官方更新日志
+   原文：https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/
 
-16. [GitHub][官方更新][机器翻译] Dependabot 提醒现已在非活动存储库中暂停
-   GitHub 现在将关闭过去一年中大多数无活动仓库的 Dependabot 警报。这些存储库的现有警报将被存档，而非删除，您可以随时恢复这些警报。对于漏洞……文章“Dependabot 警报现已在不活跃的仓库中暂停”最初发表于 GitHub 博客。
-   筛选分：76.7/100 · 来源权重9 · 信源靠前
-   原文标题：Dependabot alerts now pause on inactive repositories
-   来源：GitHub Changelog · 12-09 05:56 · GitHub 官方更新日志 · 机器翻译
-   原文：https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/
+12. [GitHub][官方更新][重要] View and remove organization access to your npm packages
+   You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access grante… The post View and remove organization access to your npm packages appeared fir…
+   筛选分：78.8/100 · 来源权重9 · 信源靠前 · 近时更新
+   来源：GitHub Changelog · 12-11 01:57 · GitHub 官方更新日志
+   原文：https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/
 
-17. [国内][政策][高重要度] 【视频】中央军委主席习近平签署命令 发布《军队战略规划工作条例》
-   筛选分：100.0/100 · 来源权重10 · 信源靠前 · 关键词：规划、中央、发布 · 国内类别：policy
-   来源：中国政府网 要闻 · 12-09 08:00 · 中国政府网
-   原文：https://tv.cctv.com/2026/12/09/VIDERKI4YyznJ1NbUOnJ0ojk261209.shtml
+13. [国内][政策][多源热点] 李强出席中央经济工作会议并讲话
+   筛选分：100.0/100 · 来源权重10 · 信源靠前 · 关键词：中央、经济、会议 · 国内类别：policy · 多源交叉2家
+   来源：中国政府网 要闻 · 12-10 08:00 · 中国政府网
+   原文：https://www.gov.cn/yaowen/liebiao/202612/content_7088356.htm
 
-18. [国内][政策][重要] “坚定信心、攻坚克难，推动高质量发展行稳致远”——以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好
-   筛选分：89.3/100 · 来源权重10 · 关键词：中央、经济、发展 · 国内类别：policy
-   来源：中国政府网 要闻 · 12-09 08:00 · 中国政府网
-   原文：https://www.gov.cn/yaowen/liebiao/202612/content_7088220.htm
+14. [国内][政策][多源热点] 中央经济工作会议：做好2027年经济工作，要把握好这些重大问题
+   筛选分：100.0/100 · 来源权重10 · 信源靠前 · 关键词：重大、中央、经济 · 国内类别：policy · 多源交叉2家
+   来源：中国政府网 要闻 · 12-10 08:00 · 中国政府网
+   原文：https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7088348.htm
 
-19. [国内][政策][重要] 《南亚营商环境报告2025/2026》在云南发布
-   中新社云南玉溪12月9日电 (时文枝)《南亚营商环境报告2025/2026》9日在云南省玉溪市发布。“报告”指出，过去一年，南亚各国在推动政策落地方面改进显著，市场准入门槛持续降低，区域基础设施互联互通水平提升。
-   筛选分：88.5/100 · 来源权重6 · 信源靠前 · 近时更新 · 关键词：政策、发布、市场 · 国内类别：policy
-   来源：中新网 财经 · 12-09 22:36 · 中国新闻网财经新闻
-   原文：https://www.chinanews.com.cn/cj/2026/12-09/10745849.shtml
+15. [国内][政策][多源热点] 【视频】中央经济工作会议在北京举行
+   筛选分：100.0/100 · 来源权重10 · 信源靠前 · 关键词：中央、经济、会议 · 国内类别：policy · 多源交叉2家
+   来源：中国政府网 要闻 · 12-10 08:00 · 中国政府网
+   原文：https://tv.cctv.com/2026/12/10/VIDEkGA20IPCRLZ3UyLncvIB261210.shtml
 
-20. [国内][科技][高重要度] 我国成功发射遥感五十六号22-27星
-   中新网北京12月10日电 (马帅莎 张艳)北京时间12月10日7时27分，我国在酒泉卫星发射中心使用长征四号乙运载火箭，成功将遥感五十六号22-27星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。该卫星主要用于科学试验、国土资源普查、农产品估产和防灾减灾等领域。
-   筛选分：93.9/100 · 来源权重6 · 信源靠前 · 近时更新 · 关键词：卫星、发射 · 国内类别：tech
-   来源：中新网 国内 · 12-10 08:06 · 中国新闻网国内新闻
-   原文：https://www.chinanews.com.cn/gn/2026/12-10/10745897.shtml
+16. [世界][高重要度] 欧盟第22轮对俄制裁谈判陷入僵局
+   由于保加利亚等国提出异议，在多轮磋商后，欧盟成员国9日未能就第22轮对俄制裁方案达成一致，相关谈判陷入僵局。
+   筛选分：90.1/100 · 来源权重7 · 信源靠前 · 近时更新 · 关键词：谈判、制裁
+   来源：中新网 世界 · 12-11 05:57 · 中国新闻网国际新闻
+   原文：https://www.chinanews.com.cn/gj/2026/12-11/10746614.shtml
 
-21. [国内][科技][重要] 上海发布乡村振兴投资基金 首期规模10亿元
-   中新网上海12月9日电(记者 缪璐)上海市乡村振兴投资基金发布活动9日在上海国投路演中心举行。上海市乡村振兴投资基金目标规模30亿元(人民币，下同)，首期规模10亿元，将立足上海超大型城市实际，以市场化股权投资赋能农业科技和产业融合，为推进乡村全面振兴、实现农业科技自立自强注入金融活水。
-   筛选分：86.1/100 · 来源权重6 · 近时更新 · 关键词：发布、金融、市场 · 国内类别：tech
-   来源：中新网 财经 · 12-09 21:12 · 中国新闻网财经新闻
-   原文：https://www.chinanews.com.cn/cj/2026/12-09/10745781.shtml
+17. [世界][高重要度] 世卫组织报告：全球疟疾防治进展放缓，疾病演变带来新挑战
+   世界卫生组织周三发布的《2026年世界疟疾报告》指出，尽管全球疟疾防治工作已挽救大量生命，但冲突、极端天气、生物威胁以及持续存在的资金缺口正威胁着已有成果，全球疟疾防治进展放缓。
+   筛选分：94.2/100 · 来源权重9 · 信源靠前 · 关键词：冲突、发布
+   来源：联合国新闻 中文 · 12-09 20:00 · 联合国新闻
+   原文：https://news.un.org/feed/view/zh/story/2026/12/1143334
 
-22. [世界][高重要度] 美联储主席：通胀水平依然过高 给美民众带来沉重负担
-   当地时间12月9日，美联储主席凯文·沃什在货币政策会议后的新闻发布会上表示，尽管美国经济依然强劲且具有韧性，劳动力市场保持稳定，但通胀水平持续高于目标，价格上涨已波及52%的商品和服务，通胀呈现出更为普遍的特征。
-   筛选分：96.1/100 · 来源权重7 · 近时更新 · 关键词：政策、发布、经济
-   来源：中新网 世界 · 12-10 06:17 · 中国新闻网国际新闻
-   原文：https://www.chinanews.com.cn/gj/2026/12-10/10745877.shtml
+18. [战争与冲突][重要] 黎巴嫩总理发表电视讲话 强调维护国家安全
+   当地时间10日20时，黎巴嫩总理纳瓦夫·萨拉姆向全国发表电视讲话。萨拉姆重申政府的坚定立场，强调战争与和平的决定权必须完全掌握在国家手中，并依靠国家自身力量，将国家权力延伸至黎巴嫩全境。
+   筛选分：88.9/100 · 来源权重7 · 信源靠前 · 近时更新 · 关键词：战争、安全
+   来源：中新网 世界 · 12-11 05:56 · 中国新闻网国际新闻
+   原文：https://www.chinanews.com.cn/gj/2026/12-11/10746613.shtml
 
-23. [世界][重要] 联合国警告非洲毒品贩运威胁和平与安全 呼吁加强预防和区域合作
-   安理会周二召开关于“非洲毒品贩运对和平与安全的威胁：加强预防与区域合作”的简报会。两位联合国高级官员在会上发出警告：毒品贩运已从刑事司法问题演变为威胁非洲和平、安全与稳定的紧迫挑战。
-   筛选分：85.0/100 · 来源权重9 · 信源靠前 · 关键词：安全、合作
-   来源：联合国新闻 中文 · 12-08 20:00 · 联合国新闻
-   原文：https://news.un.org/feed/view/zh/story/2026/12/1143326
-
-24. [战争与冲突][高重要度] 俄称南部城市遭乌军“大规模”袭击 已致8人死亡
-   中新网12月10日电 综合俄罗斯媒体报道，俄罗斯南部城市9日遭乌军“大规模”袭击。俄罗斯南部罗斯托夫州州长9日表示，乌军对该州港口城市塔甘罗格发动导弹和无人机袭击，造成8人死亡，78人受伤。塔甘罗格当局已在受袭区域宣布进入紧急状态，并开始评估损失。
-   筛选分：100.0/100 · 来源权重7 · 信源靠前 · 近时更新 · 关键词：紧急、袭击、导弹
-   来源：中新网 世界 · 12-10 08:16 · 中国新闻网国际新闻
-   原文：https://www.chinanews.com.cn/gj/2026/12-10/10745899.shtml
-
-25. [战争与冲突][高重要度] 伊朗抗议活动一周年：人权高专对镇压加剧、死刑激增和经济困境表示关切
-   联合国人权事务高级专员蒂尔克周二表示，过去一年，伊朗人民在权利和自由受到长期限制、国内镇压加剧以及经济困境不断恶化的情况下，承受着日益加深的苦难。他敦促伊朗当局停止镇压，并呼吁各方停止敌对行动，重返谈判桌。
-   筛选分：92.2/100 · 来源权重9 · 信源靠前 · 关键词：谈判、经济
-   来源：联合国新闻 中文 · 12-08 20:00 · 联合国新闻
-   原文：https://news.un.org/feed/view/zh/story/2026/12/1143327
-
-26. [战争与冲突][高重要度] 俄外交部：日本计划在北海道部署导弹属“蓄意敌对”
-   中新社莫斯科12月9日电 俄罗斯外交部发言人扎哈罗娃9日在例行记者会上表示，针对日本计划在紧邻俄边境地区部署高超音速导弹系统，俄方将在制定保障国家安全的补偿性反制措施时将其纳入考量。
-   筛选分：95.5/100 · 来源权重7 · 信源靠前 · 近时更新 · 关键词：导弹、安全
-   来源：中新网 世界 · 12-10 08:20 · 中国新闻网国际新闻
-   原文：https://www.chinanews.com.cn/gj/2026/12-10/10745901.shtml
+19. [战争与冲突][高重要度] 联合国报告：乌克兰平民伤亡人数创2022年以来新高
+   联合国人权事务高级专员办事处周三发布报告指出，过去六个月，乌克兰平民伤亡人数达到2022年初以来的最高水平。针对民用基础设施的袭击加剧，对能源设施的大规模打击导致乌克兰部分地区在冬季来临前就出现长期停电。
+   筛选分：100.0/100 · 来源权重9 · 信源靠前 · 关键词：袭击、伤亡、发布
+   来源：联合国新闻 中文 · 12-09 20:00 · 联合国新闻
+   原文：https://news.un.org/feed/view/zh/story/2026/12/1143333
 
 战争栏目说明：内容来自公开报道与冲突研究机构。交战方说法、伤亡数字和战果可能无法独立核实，请以原文时间和来源判断。
 
@@ -175,24 +122,25 @@
 
 - AIHOT 日报：失败 · HTTPError
 - AIHOT 精选 API：失败 · HTTPError
-- OpenAI News：正常 · 48小时内 6 条
+- OpenAI News：正常 · 48小时内 5 条
 - Google DeepMind Blog：正常 · 48小时内无符合栏目的内容
-- NVIDIA Developer Blog：正常 · 48小时内 5 条
+- NVIDIA Developer Blog：正常 · 48小时内 3 条
 - GitHub Trending：正常 · 48小时内 12 条
-- GitHub Weekly Trending：正常 · 48小时内 18 条
-- GitHub Changelog：正常 · 48小时内 6 条
-- GitHub Blog：正常 · 48小时内 3 条
-- 中国政府网 要闻：正常 · 48小时内 9 条
-- 中新网 国内：正常 · 48小时内 29 条
+- GitHub Weekly Trending：正常 · 48小时内 19 条
+- GitHub Changelog：正常 · 48小时内 8 条
+- GitHub Blog：正常 · 48小时内 4 条
+- 中国政府网 要闻：正常 · 48小时内 8 条
+- 中新网 国内：正常 · 48小时内 27 条
 - 中新网 财经：正常 · 48小时内 30 条
-- 中新网 滚动：正常 · 48小时内 28 条
+- 中新网 滚动：正常 · 48小时内 29 条
 - 中新网 世界：正常 · 48小时内 30 条
-- The Guardian China：正常 · 48小时内 7 条
-- BBC World：正常 · 48小时内 34 条
-- 联合国新闻 中文：正常 · 48小时内 4 条
+- The Guardian China：正常 · 48小时内 4 条
+- BBC World：正常 · 48小时内 35 条
+- 联合国新闻 中文：正常 · 48小时内 7 条
 - GitHub 下载热度：已核对 8 个项目
-- 质量门槛：保留 26/40 条
-- 中文翻译：成功 16 条
+- 多源交叉：9 条获得重要性加成
+- 质量门槛：保留 19/38 条
+- 中文翻译：成功 4 条，失败 7 条并保留原文
 
 在线版：https://heibaixiong1118.github.io/ai-daily-site/
 AIHOT 日报页：https://aihot.news/daily
