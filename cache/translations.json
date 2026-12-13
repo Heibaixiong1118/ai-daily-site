@@ -475,5 +475,11 @@
   "Programmatic tool calling in GitHub Copilot": "GitHub Copilot 中的编程工具调用",
   "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .": "您现在可以选择在GitHub Copilot CLI、GitHub Copilot应用、Visual Studio Code和Copilot SDK中启用编程工具调用功能，该功能现已提供公开预览。这篇文章《GitHub Copilot中的编程工具调用》最初发表在GitHub博客上。",
   "Issue artifacts are now generally available": "问题工件现已正式推出",
-  "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio… The post Issue artifacts are now generally available appeared first on The GitHub Blog .": "问题工件现已正式推出，为您提供了一个将代理生成的输出和其他重要上下文直接附加到问题的地方。通过保留计划、研究、链接和可视化……文章“问题工件现已正式发布”最初发布于GitHub博客。"
+  "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio… The post Issue artifacts are now generally available appeared first on The GitHub Blog .": "问题工件现已正式推出，为您提供了一个将代理生成的输出和其他重要上下文直接附加到问题的地方。通过保留计划、研究、链接和可视化……文章“问题工件现已正式发布”最初发布于GitHub博客。",
+  "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀": "一个适用于 Rust 的 GPU 加速开源 UI 框架，结合了即时模式和保留模式。🚀",
+  "Decision models in GitHub Copilot": "GitHub Copilot 中的决策模型",
+  "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .": "现在，您可以在Copilot SDK和所有客户端的公开预览版中以编程方式使用决策模型。《GitHub Copilot中的决策模型》一文最初发布在GitHub博客上。",
+  "GPT-6.3 Astra in GitHub Copilot": "GitHub Copilot 中的 GPT-6.3 Astra",
+  "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .": "GPT-6.3 Astra 是 OpenAI 的最新 Astra 模型，现已在 GitHub Copilot 中正式上线。它专为代理编码、长时间运行的任务和终端工作而设计。在早期测试中，GPT-6.3 Astra sol… 这篇题为“GitHub Copilot 中的 GPT-6.3 Astra”的文章最初发布在 GitHub 博客上。",
+  "Local inference engine optimized for NVIDIA Blackwell": "针对 NVIDIA Blackwell 优化的本地推理引擎"
 }
