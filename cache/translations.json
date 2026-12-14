@@ -481,5 +481,6 @@
   "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .": "现在，您可以在Copilot SDK和所有客户端的公开预览版中以编程方式使用决策模型。《GitHub Copilot中的决策模型》一文最初发布在GitHub博客上。",
   "GPT-6.3 Astra in GitHub Copilot": "GitHub Copilot 中的 GPT-6.3 Astra",
   "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .": "GPT-6.3 Astra 是 OpenAI 的最新 Astra 模型，现已在 GitHub Copilot 中正式上线。它专为代理编码、长时间运行的任务和终端工作而设计。在早期测试中，GPT-6.3 Astra sol… 这篇题为“GitHub Copilot 中的 GPT-6.3 Astra”的文章最初发布在 GitHub 博客上。",
-  "Local inference engine optimized for NVIDIA Blackwell": "针对 NVIDIA Blackwell 优化的本地推理引擎"
+  "Local inference engine optimized for NVIDIA Blackwell": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+  "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。"
 }
