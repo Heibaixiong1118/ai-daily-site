@@ -482,5 +482,12 @@
   "GPT-6.3 Astra in GitHub Copilot": "GitHub Copilot 中的 GPT-6.3 Astra",
   "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .": "GPT-6.3 Astra 是 OpenAI 的最新 Astra 模型，现已在 GitHub Copilot 中正式上线。它专为代理编码、长时间运行的任务和终端工作而设计。在早期测试中，GPT-6.3 Astra sol… 这篇题为“GitHub Copilot 中的 GPT-6.3 Astra”的文章最初发布在 GitHub 博客上。",
   "Local inference engine optimized for NVIDIA Blackwell": "针对 NVIDIA Blackwell 优化的本地推理引擎",
-  "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。"
+  "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。",
+  "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.": "开源 AI 视频编辑器：编辑您自己的视频片段，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。",
+  "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.": "开源、自托管的客户支持服务台，采用单个二进制文件。Intercom、Zendesk、Chatwoot 的轻量级替代方案。",
+  "npm to end direct publishing with bypass-2FA tokens": "npm 将停止使用绕过双重身份验证 (2FA) 的令牌进行直接发布",
+  "npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir… The post npm to end direct publishing with bypass-2FA tokens appeared first on The GitHub Blog .": "npm 计划于 2027 年 2 月 28 日终止使用绕过双因素身份验证 (2FA) 的精细访问令牌 (GAT) 进行直接发布。当此变更生效时，npm 将自动……文章“npm 将停止使用绕过双重身份验证 (2FA) 的令牌进行直接发布”最初发布于 GitHub 博客。",
+  "Package firewall now supports Python packages": "软件包防火墙现已支持 Python 软件包",
+  "GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages. The post Package firewall now supports Python packages appeared first on The GitHub Blog .": "GitHub软件包防火墙现在会根据贵企业的政策检查从PyPI拉取的Python软件包，从而将此前仅涵盖npm软件包的保护范围进一步扩展。博文“软件包防火墙现已支持 Python 软件包”最初发布于 GitHub 博客。",
+  "Minecraft 26.3 rewritten in Rust.": "用 Rust 重写的 Minecraft 26.3。"
 }
