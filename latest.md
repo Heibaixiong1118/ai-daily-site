@@ -1,174 +1,180 @@
-每日简报 · AI / 国内 / 世界 / 战争与冲突 · 2026-12-16
+每日简报 · AI / 国内 / 世界 / 战争与冲突 · 2026-12-17
 
 提醒：AIHOT 日报没有成功获取；本次仅显示官方直采内容，聚合站缺失不代表新闻缺失。
 
-1. [AI 官方直采][机器翻译] Gemini Decision 2：前沿决策模型
-   筛选分：78.5/100 · 官方发布 · AI相关度10 · 信源位次2
+1. [AI 官方直采][机器翻译] 在 NVIDIA Jetson 上使用开放模型构建您的下一个 AI 项目
+   将摄像头变成了解您工作空间的助手，为机器人提供对话式界面，或打造能够检测事件并……的视频监视器。
+   筛选分：76.5/100 · 官方发布 · AI相关度9 · 信源位次2
+   原文标题：Build Your Next AI Project Using Open Models on NVIDIA Jetson
+   来源：NVIDIA Developer Blog · 12-16 10:12 · NVIDIA 官方技术博客 · 机器翻译
+   原文：https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/
+
+2. [AI 官方直采][机器翻译] Gemini Decision 2：前沿决策模型
+   筛选分：75.5/100 · 官方发布 · AI相关度10 · 信源位次4
    原文标题：Gemini Decision 2: A frontier decision model
    来源：Google DeepMind Blog · 12-15 17:55 · Google DeepMind 官方发布 · 机器翻译
    原文：https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
 
-2. [AI 官方直采][机器翻译] NVIDIA Nemotron 3.5 Decision 为 AI 代理带来快速、准确的决策
+3. [AI 官方直采][机器翻译] NVIDIA Nemotron 3.5 Decision 为 AI 代理带来快速、准确的决策
    AI 代理每走一步都需要做出一些小判断。此步骤应使用哪种工具？执行此操作是否安全？这段检索到的内容实际上是……
-   筛选分：76.5/100 · 官方发布 · AI相关度9 · 信源位次2
+   筛选分：75.0/100 · 官方发布 · AI相关度9 · 信源位次3
    原文标题：NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents
    来源：NVIDIA Developer Blog · 12-16 06:56 · NVIDIA 官方技术博客 · 机器翻译
    原文：https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/
 
-3. [AI 官方直采][机器翻译] 游戏开发者新动态：DirectX 着色器模型 6.10 和 RTX Mega Geometry
-   本综述涵盖了针对从事神经渲染和细节环境工作的游戏开发者的三项更新。微软的DirectX Agility SDK 1.621使……
-   筛选分：72.0/100 · 官方发布 · AI相关度6 · 信源位次1
-   原文标题：What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry
-   来源：NVIDIA Developer Blog · 12-15 07:17 · NVIDIA 官方技术博客 · 机器翻译
-   原文：https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/
-
-4. [AI 官方直采][机器翻译] Gemini 4 如何帮助科学家加速研究
+4. [AI 官方直采][机器翻译] 借助 Gemini Live 1 和 Gemini Live Duplex 1，拓展自然对话的边界
    筛选分：70.0/100 · 官方发布 · AI相关度5 · 信源位次1
+   原文标题：Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
+   来源：Google DeepMind Blog · 12-17 04:03 · Google DeepMind 官方发布 · 机器翻译
+   原文：https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+
+5. [AI 官方直采][机器翻译] 借助 Gemini Titanium 推进前沿网络防御
+   筛选分：68.5/100 · 官方发布 · AI相关度5 · 信源位次2
+   原文标题：Advancing frontier cyber defense with Gemini Titanium
+   来源：Google DeepMind Blog · 12-17 00:00 · Google DeepMind 官方发布 · 机器翻译
+   原文：https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+
+6. [AI 官方直采][机器翻译] Gemini 4 如何帮助科学家加速研究
+   筛选分：67.0/100 · 官方发布 · AI相关度5 · 信源位次3
    原文标题：How Gemini 4 is helping scientists accelerate their research
    来源：Google DeepMind Blog · 12-16 01:53 · Google DeepMind 官方发布 · 机器翻译
    原文：https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/
 
-5. [AI 官方直采][机器翻译] Meesho 如何让 AI 处理低风险的拉取请求
-   Meesho 的代码审查系统采用 GPT‑6.1 Sol 和 Codex SDK 构建，可检查已知的漏洞，并标记高风险变更以供人工审查。
-   筛选分：65.5/100 · 官方发布 · AI相关度5 · 信源位次4
-   原文标题：How Meesho lets AI clear low-risk pull requests
-   来源：OpenAI News · 12-15 16:00 · OpenAI 官方发布 · 机器翻译
-   原文：https://openai.com/business/customer-stories/meesho-code-review-codex
+7. [AI 官方直采][机器翻译] 德国电信如何将对话转化为联系
+   了解德国电信如何使用OpenAI模型和Codex将实时AI翻译应用于电话通话，从而打破语言障碍并加速创新。
+   筛选分：66.0/100 · 官方发布 · AI相关度3 · 信源位次1
+   原文标题：How Deutsche Telekom turns conversation into connection
+   来源：OpenAI News · 12-16 08:00 · OpenAI 官方发布 · 机器翻译
+   原文：https://openai.com/business/customer-stories/deutsche-telekom-iaw
 
-6. [AI 官方直采][机器翻译] 人工智能的应用正在加速。企业之间的差距也在拉大。
-   2026 年，企业人工智能的使用量翻了一番多，代理遍布各个行业。了解前沿企业如何与人工智能合作，以及如何为 2027 年的代理型企业做好准备。
-   筛选分：65.0/100 · 官方发布 · AI相关度4 · 信源位次3
-   原文标题：AI use is accelerating. So is the gap between companies.
-   来源：OpenAI News · 12-15 14:00 · OpenAI 官方发布 · 机器翻译
-   原文：https://openai.com/index/enterprise-ai-in-2027
-
-7. [GitHub][今日热门][机器翻译] BitterSecurity/Decepticon
-   用途：用于红队的自主黑客代理 · 语言：Python · 今日新增 1,685 stars
+8. [GitHub][今日热门][机器翻译] openai/plugins
+   用途：OpenAI 插件 · 语言：JavaScript · 今日新增 620 stars
    筛选分：86.0/100 · 来源权重10 · 信源靠前 · 近时更新
-   来源：GitHub Trending · 12-16 08:30 · GitHub 今日趋势 · 机器翻译
-   原文：https://github.com/BitterSecurity/Decepticon
+   来源：GitHub Trending · 12-17 08:30 · GitHub 今日趋势 · 机器翻译
+   原文：https://github.com/openai/plugins
 
-8. [GitHub][今日热门][机器翻译] heygen-com/hyperframes
-   用途：开源 AI 视频编辑器：编辑您自己的视频片段，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。 · 语言：TypeScript · 今日新增 3,193 stars
+9. [GitHub][今日热门][机器翻译] danieldaeschle/rusty-teams
+   用途：一款快速的本地 Microsoft Teams 聊天客户端。 · 语言：Rust · 今日新增 825 stars
    筛选分：84.8/100 · 来源权重10 · 信源靠前 · 近时更新
-   来源：GitHub Trending · 12-16 08:30 · GitHub 今日趋势 · 机器翻译
+   来源：GitHub Trending · 12-17 08:30 · GitHub 今日趋势 · 机器翻译
+   原文：https://github.com/danieldaeschle/rusty-teams
+
+10. [GitHub][今日热门][机器翻译] heygen-com/hyperframes
+   用途：开源 AI 视频编辑器：编辑您自己的视频片段，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。 · 语言：TypeScript · 今日新增 2,118 stars
+   筛选分：83.6/100 · 来源权重10 · 信源靠前 · 近时更新
+   来源：GitHub Trending · 12-17 08:30 · GitHub 今日趋势 · 机器翻译
    原文：https://github.com/heygen-com/hyperframes
 
-9. [GitHub][今日热门][机器翻译] NousResearch/hermes-agent
-   用途：与您共同成长的代理商 · 语言：Python · 今日新增 672 stars
-   筛选分：83.6/100 · 来源权重10 · 信源靠前 · 近时更新
-   来源：GitHub Trending · 12-16 08:30 · GitHub 今日趋势 · 机器翻译
-   原文：https://github.com/NousResearch/hermes-agent
-
-10. [GitHub][近日关注][机器翻译] stablyai/orca
-   用途：Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。 · 语言：TypeScript · 本周新增 19,879 stars · 近30天Release资产下载 19,229,813
-   筛选分：83.1/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载19,229,813
-   来源：GitHub Weekly Trending · 12-16 08:31 · GitHub 本周趋势 · 机器翻译
+11. [GitHub][近日关注][机器翻译] stablyai/orca
+   用途：Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。 · 语言：TypeScript · 本周新增 19,863 stars
+   筛选分：69.1/100 · 来源权重9 · 近时更新 · 近期关注最高
+   来源：GitHub Weekly Trending · 12-17 08:30 · GitHub 本周趋势 · 机器翻译
    原文：https://github.com/stablyai/orca
 
-11. [GitHub][下载最高][机器翻译] PurpleDoubleD/locally-uncensored
-   用途：适用于您桌面的多合一本地 AI 工作室：一款免费的开源应用程序，集聊天、图像和视频生成以及编程代理于一身。Windows 和 Linux。无需 Docker、无需终端、无需云。 · 语言：TypeScript · 本周新增 3,996 stars · 近30天Release资产下载 515,243
-   筛选分：83.5/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载515,243
-   来源：GitHub Weekly Trending · 12-16 08:31 · GitHub 本周趋势 · 机器翻译
-   原文：https://github.com/PurpleDoubleD/locally-uncensored
+12. [GitHub][下载最高][重要] twobirdsfly/Hentai-Park
+   用途：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls · 语言：TypeScript · 本周新增 12…
+   筛选分：87.1/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载625,880
+   来源：GitHub Weekly Trending · 12-17 08:30 · GitHub 本周趋势
+   原文：https://github.com/twobirdsfly/Hentai-Park
 
-12. [GitHub][官方更新][机器翻译] GitHub Copilot 模型将于 2026 年 12 月 14 日弃用
-   自 2026 年 12 月 14 日起，我们在大多数 GitHub Copilot 体验中弃用了以下模型，包括 Copilot Chat、内联编辑、提问和代理模式以及代码补全。Claude Haiku……文章《GitHub Copilot模型将于2026年12月14日弃用》最初发布在GitHub博客上。
+13. [GitHub][官方更新][机器翻译] GitHub CLI：新登录的默认过期令牌
+   从 GitHub CLI 2.108 开始，当您通过浏览器中的 OAuth 设备流使用 gh auth login 登录时，GitHub CLI 将默认请求短期 OAuth 访问令牌。自10月以来，y… 博文《GitHub CLI：新登录默认使用有期限的令牌》最初发表于GitHub博客。
    筛选分：83.1/100 · 来源权重9 · 信源靠前 · 近时更新
-   原文标题：GitHub Copilot models deprecated on December 14, 2026
-   来源：GitHub Changelog · 12-16 05:59 · GitHub 官方更新日志 · 机器翻译
-   原文：https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/
+   原文标题：GitHub CLI: Expiring tokens by default for new sign-ins
+   来源：GitHub Changelog · 12-17 05:58 · GitHub 官方更新日志 · 机器翻译
+   原文：https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/
 
-13. [GitHub][官方更新][机器翻译] Kimi K3.1 Pro 现已在 GitHub Copilot 中上线
-   Kimi K3.1 Pro是Moonshot AI面向多步编码任务的开源模型，现已在GitHub Copilot中正式上线。文章《Kimi K3.1 Pro现已在GitHub Copilot中上线》最初发布于GitHub博客。
+14. [GitHub][官方更新][机器翻译] Enterprise 版团队现可支持多达 15,000 名成员
+   您现在可以管理访问权限，并将GitHub Copilot席位分配给更大的群组，而无需将其拆分到多个企业团队中。在GitHub Enterprise Cloud上，默认限制已从5,00…翻了两番。这篇文章《企业团队现在最多可支持15,000名成员》最初发布在The GitHub Blog上。
    筛选分：81.8/100 · 来源权重9 · 信源靠前 · 近时更新
-   原文标题：Kimi K3.1 Pro is now available in GitHub Copilot
-   来源：GitHub Changelog · 12-16 05:31 · GitHub 官方更新日志 · 机器翻译
-   原文：https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/
+   原文标题：Enterprise teams now support up to 15,000 members
+   来源：GitHub Changelog · 12-17 05:24 · GitHub 官方更新日志 · 机器翻译
+   原文：https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/
 
-14. [GitHub][官方更新][机器翻译] 在印度和巴西拥有数据驻留的 GitHub Enterprise Cloud现已正式推出
-   在巴西和印度拥有数据驻留的GitHub Enterprise Cloud现已正式发布，使GitHub Enterprise Cloud客户在选择代码和仓库的存放位置时拥有更大的灵活性……这篇文章《在印度和巴西拥有数据驻留的GitHub Enterprise Cloud现已正式发布》最初发布在The GitHub Blog上。
-   筛选分：80.5/100 · 来源权重9 · 信源靠前 · 近时更新
-   原文标题：GitHub Enterprise Cloud with data residency in India and Brazil is generally available
-   来源：GitHub Changelog · 12-16 05:10 · GitHub 官方更新日志 · 机器翻译
-   原文：https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/
+15. [GitHub][官方更新][机器翻译] 通过 REST API 将代码扫描警报分配给代理自动修复
+   现在，您可以使用GitHub REST API将来自同一仓库的最多25个GitHub代码扫描警报分配给单个代理自动修复会话。这使您可以将与选择……相同的工作流自动化。文章“通过REST API将代码扫描警报分配给Agentic Autofix”最初发布在GitHub博客上。
+   筛选分：80.3/100 · 来源权重9 · 信源靠前 · 近时更新
+   原文标题：Assign code scanning alerts to agentic autofix via REST API
+   来源：GitHub Changelog · 12-17 03:42 · GitHub 官方更新日志 · 机器翻译
+   原文：https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/
 
-15. [GitHub][官方更新][机器翻译] GitHub Copilot Fusion如何为编码代理任务节省精力
-   在与微软AI for Good Lab合作进行的一项新分析中，Copilot Fusion在Terminal-Bench 4.1上的每次尝试中使用的能耗比排名第二的工具估计低41%。这篇文章《GitHub Copilot Fusion如何节省编码代理任务的能耗》最初发布在GitHub博客上。
-   筛选分：79.6/100 · 来源权重8 · 信源靠前 · 近时更新
-   原文标题：How GitHub Copilot Fusion can save energy on coding agent tasks
-   来源：GitHub Blog · 12-16 00:00 · GitHub 官方博客 · 机器翻译
-   原文：https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/
+16. [GitHub][官方更新][机器翻译] 如何使用评估来提高GitHub Copilot的有效性
+   本分步指南将帮助您培养和提升您每天使用的技能。博文《如何使用评估来提高 GitHub Copilot 的效率》最初发布在 GitHub 博客上。
+   筛选分：79.8/100 · 来源权重8 · 信源靠前 · 近时更新
+   原文标题：How to use evals to make GitHub Copilot more effective
+   来源：GitHub Blog · 12-17 01:31 · GitHub 官方博客 · 机器翻译
+   原文：https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/
 
-16. [GitHub][官方更新][机器翻译] GitHub Enterprise Server 3.23现已正式发布
-   GitHub Enterprise Server (GHES) 3.23现已推出，并在整个平台上引入了新功能。以下是3.23版本的几大亮点：文章《GitHub Enterprise Server 3.23现已正式发布》最初发布于GitHub博客。
-   筛选分：79.3/100 · 来源权重9 · 信源靠前 · 近时更新
-   原文标题：GitHub Enterprise Server 3.23 is now generally available
-   来源：GitHub Changelog · 12-16 04:55 · GitHub 官方更新日志 · 机器翻译
-   原文：https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/
+17. [GitHub][官方更新][机器翻译] GitHub Copilot 应用中的 MCP 应用
+   您现在可以在GitHub Copilot应用的公开预览版中使用交互式模型上下文协议（MCP）应用。《GitHub Copilot应用中的MCP应用》一文最初发布在GitHub博客上。
+   筛选分：78.6/100 · 来源权重9 · 信源靠前 · 近时更新
+   原文标题：MCP Apps in the GitHub Copilot app
+   来源：GitHub Changelog · 12-17 00:50 · GitHub 官方更新日志 · 机器翻译
+   原文：https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/
 
-17. [国内][政策][高重要度] 【视频】李强签署国务院令 公布《生产安全事故隐患排查治理条例》
-   筛选分：96.3/100 · 来源权重10 · 关键词：事故、国务院、安全 · 国内类别：policy
-   来源：中国政府网 要闻 · 12-15 08:00 · 中国政府网
-   原文：https://tv.cctv.com/2026/12/15/VIDEPLO7xOUyIwhnOFTqQjls261215.shtml
+18. [国内][政策][高重要度] 三大政策性银行 集体发声
+   近日，国家开发银行、中国进出口银行、中国农业发展银行召开会议，传达学习中央经济工作会议精神，研究贯彻落实工作。
+   筛选分：100.0/100 · 来源权重6 · 信源靠前 · 近时更新 · 关键词：政策、中央、经济 · 国内类别：policy
+   来源：中新网 财经 · 12-17 06:10 · 中国新闻网财经新闻
+   原文：https://www.chinanews.com.cn/cj/2026/12-17/10750070.shtml
 
-18. [国内][政策][高重要度] 新华社评论员：更好统筹发展和安全，有效防范化解风险——论学习贯彻中央经济工作会议精神
-   筛选分：90.9/100 · 来源权重10 · 关键词：中央、经济、安全 · 国内类别：policy
-   来源：中国政府网 要闻 · 12-15 08:00 · 中国政府网
-   原文：https://www.gov.cn/yaowen/liebiao/202612/content_7088914.htm
+19. [国内][政策][高重要度] 北京丰台锚定万亿级现代化产业集群 加快建设“宇航科技城”
+   中新网北京12月16日电 (记者 杜燕)2027年，北京市丰台区将锚定万亿级现代化产业集群建设目标，坚持激活力、促创新、扩内需、优环境协同发力，因地制宜发展新质生产力，全力培育首都南部地区新的增长极。其中，将制定商业航天等领域支持政策，加快建设“宇航科技城”。
+   筛选分：94.0/100 · 来源权重6 · 信源靠前 · 近时更新 · 关键词：政策、科技、航天 · 国内类别：policy
+   来源：中新网 财经 · 12-16 21:47 · 中国新闻网财经新闻
+   原文：https://www.chinanews.com.cn/cj/2026/12-16/10750042.shtml
 
-19. [国内][政策][重要] 习言道｜坚持把发展经济的着力点放在实体经济上
-   12月16日出版的《求是》杂志发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《扎扎实实建设现代化产业体系》。这是习近平总书记2017年10月至2026年1月期间有关重要论述的节录。
-   筛选分：86.8/100 · 来源权重6 · 信源靠前 · 近时更新 · 关键词：中央、经济、发展 · 国内类别：policy
-   来源：中新网 国内 · 12-16 07:22 · 中国新闻网国内新闻
-   原文：https://www.chinanews.com.cn/gn/2026/12-16/10749406.shtml
+20. [国内][政策][重要] 解读中央经济工作会议：新动能“新”在哪
+   原标题：中国经济面面观｜解读中央经济工作会议：新动能“新”在哪
+   筛选分：89.9/100 · 来源权重6 · 信源靠前 · 近时更新 · 关键词：中央、经济、会议 · 国内类别：policy
+   来源：中新网 财经 · 12-16 22:05 · 中国新闻网财经新闻
+   原文：https://www.chinanews.com.cn/cj/2026/12-16/10750028.shtml
 
-20. [国内][财经][多源热点] 习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）
-   筛选分：98.5/100 · 来源权重10 · 信源靠前 · 近时更新 · 关键词：能源、会议 · 国内类别：economy · 多源交叉2家
+21. [国内][财经][多源热点] 运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二十一次峰会把脉世界经济、促进大国互动、共商全球治理、共谋发展合作
+   筛选分：100.0/100 · 来源权重10 · 信源靠前 · 近时更新 · 关键词：经济、合作、发展 · 国内类别：economy · 多源交叉2家
+   来源：中国政府网 要闻 · 12-17 08:00 · 中国政府网
+   原文：https://www.gov.cn/yaowen/liebiao/202612/content_7089199.htm
+
+22. [国内][社会][高重要度] 习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电
+   筛选分：95.5/100 · 来源权重10 · 信源靠前 · 关键词：爆炸、事故 · 国内类别：society
    来源：中国政府网 要闻 · 12-16 08:00 · 中国政府网
-   原文：https://www.gov.cn/yaowen/liebiao/202612/content_7089051.htm
+   原文：https://www.gov.cn/yaowen/liebiao/202612/content_7089167.htm
 
-21. [国内][科技][重要] 一张AI账单，折射人工智能消费新趋势
-   《中国经济周刊》记者 谢 玮
-   筛选分：88.5/100 · 来源权重6 · 信源靠前 · 近时更新 · 关键词：经济、人工智能 · 国内类别：tech
-   来源：中新网 财经 · 12-16 07:43 · 中国新闻网财经新闻
-   原文：https://www.chinanews.com.cn/cj/2026/12-16/10749426.shtml
+23. [国内][社会][重要] 天天学习｜千万里，牵挂如一
+   ｜天天学习｜12月14日5时13分许，甘肃省白银市会宁县发生5.8级地震，造成重大人员伤亡。
+   筛选分：85.8/100 · 来源权重6 · 近时更新 · 关键词：重大、地震、伤亡 · 国内类别：society
+   来源：中新网 国内 · 12-16 19:28 · 中国新闻网国内新闻
+   原文：https://www.chinanews.com.cn/gn/2026/12-16/10749912.shtml
 
-22. [国内][科技][重要] 习言道｜人工智能不能成为“富国和富人的游戏”
-   当地时间12月15日，国家主席习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话中指出——
-   筛选分：87.9/100 · 来源权重6 · 信源靠前 · 近时更新 · 关键词：人工智能、会议 · 国内类别：tech
-   来源：中新网 国内 · 12-16 08:02 · 中国新闻网国内新闻
-   原文：https://www.chinanews.com.cn/gn/2026/12-16/10749417.shtml
+24. [世界][高重要度] 以军承认“意外”击中联合国哨所致人员伤亡 古特雷斯发声
+   中新网12月17日电 综合外媒报道，当地时间16日，以色列军方发言人称，以军当天在叙利亚南部发射的一枚炮弹偏离预定目标，“误击”了联合国哨所，并对此表示遗憾，承诺将展开调查。
+   筛选分：96.0/100 · 来源权重7 · 信源靠前 · 近时更新 · 关键词：伤亡、发射
+   来源：中新网 世界 · 12-17 06:55 · 中国新闻网国际新闻
+   原文：https://www.chinanews.com.cn/gj/2026/12-17/10750075.shtml
 
-23. [国内][社会][重要] 甘肃会宁震区仍可能发生余震 冬季地震避险应对指南请收好
-   12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，造成重大人员伤亡。当晚，甘肃省举行的新闻发布会上介绍，结合区域构造、历史地震活动、地震序列类型等特征，综合分析认为，震区近几日仍存在发生4至5级地震的可能。
-   筛选分：86.0/100 · 来源权重6 · 近时更新 · 关键词：重大、地震、伤亡 · 国内类别：society
-   来源：中新网 国内 · 12-15 20:47 · 中国新闻网国内新闻
-   原文：https://www.chinanews.com.cn/gn/2026/12-15/10749274.shtml
+25. [世界][高重要度] 【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头在联合国发声
+   在各国代表准备迎接明年5月第二届全球人工智能治理对话之际，一场题为“负责任的人工智能：一场属于所有人的变革”的非正式会议在联合国举行。安思哲（Anthropic)、谷歌和微软三家人工智能领域的重要企业代表出席会议，分别介绍了企业内部安全措施、AI生成内容识别技术，以及对政府监管和国际协作的政策建议。 在人工智能能力快速演进、全球治理规则仍在探索之际，科技企业如何证明自己能够负责任地开发和部署AI，正成为国际社会关注的焦点。
+   筛选分：100.0/100 · 来源权重9 · 信源靠前 · 关键词：政策、监管、科技
+   来源：联合国新闻 中文 · 12-15 20:00 · 联合国新闻
+   原文：https://news.un.org/feed/view/zh/story/2026/12/1143369
 
-24. [世界][高重要度] 尼泊尔本财年前4个月对华出口额同比增逾两倍
-   中新社加德满都12月15日电 (记者 崔楠)尼泊尔中央银行15日发布的宏观经济与金融形势报告显示，2026/27财年前4个月，按尼泊尔卢比计算，尼泊尔对华商品出口额同比增长236.9%，自华商品进口额同比增长23.9%。
-   筛选分：100.0/100 · 来源权重7 · 信源靠前 · 近时更新 · 关键词：中央、发布、经济
-   来源：中新网 世界 · 12-16 04:44 · 中国新闻网国际新闻
-   原文：https://www.chinanews.com.cn/gj/2026/12-16/10749392.shtml
+26. [世界][高重要度] 国际观察：舆论操弄背后，是日本安保政策的危险转向
+   近期，日本政府官方宣传平台上线安保专题页面，一名靠散播“阴谋论”走红的博主摇身一变成为官方代言人，虚构日本与世隔绝、资源逐步消失的故事，配上阴森恐怖的海报和耸人听闻的话术，渲染危机临近的恐慌情绪。无独有偶，该平台还曾推出“夫妻漫才”(类似中国相声)宣传视频，由丈夫以“轻松幽默”方式向妻子宣讲安保“同日常生活息息相关”，声称国际形势和日本周边环境悄然变化，强化安保政策是为了让大家安全、安心生活。
+   筛选分：90.1/100 · 来源权重7 · 近时更新 · 关键词：危机、政策、安全
+   来源：中新网 世界 · 12-16 21:28 · 中国新闻网国际新闻
+   原文：https://www.chinanews.com.cn/gj/2026/12-16/10750025.shtml
 
-25. [世界][高重要度] 国际劳工组织：农业工人收入低于整体经济水平
-   国际劳工组织周一发布的一份新报告指出，尽管农业部门占全球就业总量的四分之一以上，但农业工人的收入仍远低于整体经济水平。报告强调，农业就业普遍存在收入低且不稳定、工作条件恶劣和社会保护不足等问题，亟需采取政策措施改善农业工人的生计，特别是小农户和妇女的处境。
-   筛选分：93.6/100 · 来源权重9 · 信源靠前 · 关键词：政策、发布、经济
-   来源：联合国新闻 中文 · 12-14 20:00 · 联合国新闻
-   原文：https://news.un.org/feed/view/zh/story/2026/12/1143356
+27. [战争与冲突][重要] “反弹道导弹联盟”会议在巴黎举行
+   中新社巴黎12月16日电 (记者 李洋)“反弹道导弹联盟”会议当地时间16日在巴黎举行。法国总统马克龙与到访的乌克兰总统泽连斯基举行会谈，继续推进联合反弹道导弹计划。
+   筛选分：89.5/100 · 来源权重7 · 信源靠前 · 近时更新 · 关键词：导弹、会议
+   来源：中新网 世界 · 12-17 06:17 · 中国新闻网国际新闻
+   原文：https://www.chinanews.com.cn/gj/2026/12-17/10750073.shtml
 
-26. [世界][高重要度] 外媒关注习近平G20峰会重要讲话：中国主张助力全球经济发展 为世界注入稳定性
-   中新网12月15日电 当地时间12月14日上午，中国国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。在峰会第一阶段会议围绕“增长和去监管”议题讨论时，习近平发表题为《建设合作伙伴关系 促进世界经济增长》的重要讲话，国际媒体对此高度关注。
-   筛选分：94.4/100 · 来源权重7 · 信源靠前 · 近时更新 · 关键词：监管、经济、合作
-   来源：中新网 世界 · 12-15 22:33 · 中国新闻网国际新闻
-   原文：https://www.chinanews.com.cn/gj/2026/12-15/10749383.shtml
-
-27. [战争与冲突][高重要度] 安理会审议乌克兰局势：平民伤亡上升 儿童和弱势群体面临严峻冬季危机
-   联合国高级官员周一在安理会审议乌克兰局势时表示，战争持续近四年来，平民伤亡不断增加，能源基础设施和民用设施遭到袭击，严冬进一步加剧人道主义危机。他们呼吁各方保护平民和民用设施，确保人道主义援助准入，并通过外交努力结束战争。
-   筛选分：100.0/100 · 来源权重9 · 信源靠前 · 关键词：战争、袭击、危机
-   来源：联合国新闻 中文 · 12-14 20:00 · 联合国新闻
-   原文：https://news.un.org/feed/view/zh/story/2026/12/1143355
+28. [战争与冲突][值得关注] 独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪
+   联合国乌克兰问题独立国际调查委员会周二发布报告指出，俄罗斯当局在乌克兰被占领区强行推行俄罗斯教育体系，包括爱国主义和军事教育，严重剥夺乌克兰儿童接受尊重其文化认同、语言和民族价值观教育的基本权利。委员会认定，俄罗斯联邦犯下了“迫害”这一危害人类罪。
+   筛选分：72.2/100 · 来源权重9 · 信源靠前 · 关键词：发布
+   来源：联合国新闻 中文 · 12-15 20:00 · 联合国新闻
+   原文：https://news.un.org/feed/view/zh/story/2026/12/1143364
 
 战争栏目说明：内容来自公开报道与冲突研究机构。交战方说法、伤亡数字和战果可能无法独立核实，请以原文时间和来源判断。
 
@@ -178,24 +184,24 @@
 
 - AIHOT 日报：失败 · HTTPError
 - AIHOT 精选 API：失败 · HTTPError
-- OpenAI News：正常 · 48小时内 7 条
-- Google DeepMind Blog：正常 · 48小时内 2 条
+- OpenAI News：正常 · 48小时内 5 条
+- Google DeepMind Blog：正常 · 48小时内 4 条
 - NVIDIA Developer Blog：正常 · 48小时内 3 条
-- GitHub Trending：正常 · 48小时内 11 条
-- GitHub Weekly Trending：正常 · 48小时内 17 条
+- GitHub Trending：正常 · 48小时内 12 条
+- GitHub Weekly Trending：正常 · 48小时内 18 条
 - GitHub Changelog：正常 · 48小时内 10 条
-- GitHub Blog：正常 · 48小时内 1 条
-- 中国政府网 要闻：正常 · 48小时内 28 条
+- GitHub Blog：正常 · 48小时内 2 条
+- 中国政府网 要闻：正常 · 48小时内 19 条
 - 中新网 国内：正常 · 48小时内 30 条
 - 中新网 财经：正常 · 48小时内 30 条
-- 中新网 滚动：正常 · 48小时内 28 条
+- 中新网 滚动：正常 · 48小时内 29 条
 - 中新网 世界：正常 · 48小时内 30 条
 - The Guardian China：正常 · 48小时内 5 条
-- BBC World：正常 · 48小时内 27 条
-- 联合国新闻 中文：正常 · 48小时内 6 条
+- BBC World：正常 · 48小时内 26 条
+- 联合国新闻 中文：正常 · 48小时内 8 条
 - GitHub 下载热度：已核对 8 个项目
-- 多源交叉：16 条获得重要性加成
-- 质量门槛：保留 27/40 条
+- 多源交叉：9 条获得重要性加成
+- 质量门槛：保留 28/40 条
 - 中文翻译：成功 16 条
 
 在线版：https://heibaixiong1118.github.io/ai-daily-site/
