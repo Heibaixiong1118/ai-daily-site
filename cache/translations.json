@@ -567,5 +567,7 @@
   "Adding custom CodeQL queries to Code Scanning": "将自定义 CodeQL 查询添加到代码扫描",
   "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .": "了解如何在高级设置中配置选项，以及如何添加自定义CodeQL查询。博文“将自定义CodeQL查询添加到代码扫描”最初发布于GitHub博客。",
   "AI Scan adds alerts for weak and classical cryptography": "AI 扫描新增了针对弱加密和经典加密的警报",
-  "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appeared first on The GitHub Blog .": "您现在可以在GitHub代码扫描中使用AI扫描功能来扫描代码仓库，以发现弱加密，并为迁移到后量子加密（PQC）做好准备。“AI扫描新增了针对弱加密和经典加密的警报”一文最初发布于GitHub博客。"
+  "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appeared first on The GitHub Blog .": "您现在可以在GitHub代码扫描中使用AI扫描功能来扫描代码仓库，以发现弱加密，并为迁移到后量子加密（PQC）做好准备。“AI扫描新增了针对弱加密和经典加密的警报”一文最初发布于GitHub博客。",
+  "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.": "一个由参数化人体模型和感知栈组成的开放生态系统，从GNM Head开始。",
+  "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "3,823+ 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。"
 }
