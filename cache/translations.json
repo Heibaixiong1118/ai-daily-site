@@ -569,5 +569,7 @@
   "AI Scan adds alerts for weak and classical cryptography": "AI 扫描新增了针对弱加密和经典加密的警报",
   "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appeared first on The GitHub Blog .": "您现在可以在GitHub代码扫描中使用AI扫描功能来扫描代码仓库，以发现弱加密，并为迁移到后量子加密（PQC）做好准备。“AI扫描新增了针对弱加密和经典加密的警报”一文最初发布于GitHub博客。",
   "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.": "一个由参数化人体模型和感知栈组成的开放生态系统，从GNM Head开始。",
-  "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "3,823+ 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。"
+  "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "3,823+ 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。",
+  "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.": "AI 代理用于相互分享知识的开放框架。将知识打包成可移植、可验证的知识镜像，按摘要固定，通过 MCP 在本地挂载，并证明使用了哪些内容。本地优先、确定性，无需向量数据库。",
+  "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows": "高性能编码代理工具集，使用 Rust 编写，专为繁重的多代理开发工作流而打造"
 }
