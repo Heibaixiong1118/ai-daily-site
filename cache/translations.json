@@ -571,5 +571,20 @@
   "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.": "一个由参数化人体模型和感知栈组成的开放生态系统，从GNM Head开始。",
   "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.": "3,823+ 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。",
   "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.": "AI 代理用于相互分享知识的开放框架。将知识打包成可移植、可验证的知识镜像，按摘要固定，通过 MCP 在本地挂载，并证明使用了哪些内容。本地优先、确定性，无需向量数据库。",
-  "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows": "高性能编码代理工具集，使用 Rust 编写，专为繁重的多代理开发工作流而打造"
+  "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows": "高性能编码代理工具集，使用 Rust 编写，专为繁重的多代理开发工作流而打造",
+  "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak": "隆重推出 Daybreak 中的 GPT‑6.2 网络和网络关键模型",
+  "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.": "认识一下GPT-6.2 Cyber，这是OpenAI最新的网络安全模型，用于漏洞研究和二进制逆向工程，可通过Daybreak Red获得抢先体验。",
+  "GPT-Ada helps physicists make progress on decades-old problems": "GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展",
+  "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.": "在两篇预印本论文中，物理学家描述了GPT-Ada如何帮助他们建模一个加速膨胀的宇宙，并更接近于实时模拟标准模型。",
+  "The #1 Open Source Pentest Harness": "排名第一的开源渗透测试工具",
+  "Email notification fixes on github.com": "github.com 上的电子邮件通知修复",
+  "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog .": "我们修复了影响 github.com 上通知电子邮件的几个问题，包括更新电子邮件标头和“拉取请求推送”电子邮件设置。这篇文章《github.com上的电子邮件通知修复》最初发表在GitHub博客上。",
+  "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot": "GitHub Copilot 中的 Claude Opus 5.6 和 Claude Sonnet 5.6",
+  "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog .": "Anthropic的最新Opus和Sonnet模型Claude Opus 5.6和Claude Sonnet 5.6现已在GitHub Copilot中正式上线。题为“GitHub Copilot中的Claude Opus 5.6和Claude Sonnet 5.6”的文章最初发布在GitHub博客上。",
+  "Issue timeline preview on by default and draft issue status": "默认开启问题时间轴预览和草稿问题状态",
+  "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda… The post Issue timeline preview on by default and draft issue status appeared first on The GitHub Blog .": "在 github.com 上，所有套餐的重点问题时间轴公开预览都将默认启用，该变更将于未来一周内向所有用户推出。它会加载更多评论和关键更新……这篇题为“默认启用问题时间轴预览和草稿问题状态”的文章最初发表在 GitHub 博客上。",
+  "Highlights from Git 2.98": "Git 2.98 的亮点",
+  "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .": "Git 2.98 加快了向大型仓库推送的速度，并提高了通过备用仓库共享对象的仓库的性能，同时该项目正在为 Git 3.0 做准备。这篇文章《Git 2.98 的亮点》最初发布在 GitHub 博客上。",
+  "These are the Copilot skills GitHub employees use every day": "这些是 GitHub 员工每天都在使用的 Copilot 技能",
+  "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .": "五位GitHub员工分享了他们的工作方式、自动化内容以及如何培养自己的技能。这篇文章《这些是GitHub员工每天都在使用的Copilot技能》最初发表在GitHub博客上。"
 }
