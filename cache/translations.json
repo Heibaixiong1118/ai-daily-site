@@ -598,5 +598,11 @@
   "Public monitoring adds alerts for generic patterns": "公共监控功能可针对通用模式添加提醒",
   "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings. The post Public monitoring adds alerts for generic patterns appeared first on The GitHub Blog .": "在您所在企业的“公开监控”视图中，您现在可以看到与特定提供商无关的密钥（例如私钥和数据库连接字符串）的警报。“公共监控新增通用模式的警报”一文最初发布在GitHub博客上。",
   "What if your data analytics agent can learn in between requests?": "如果您的数据分析代理能够在请求之间学习，会怎么样？",
-  "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .": "这是迈向自我改进型分析代理的第一步。这篇文章《如果您的数据分析代理能够在请求之间学习，会怎么样？》最初发布在The GitHub Blog上。"
+  "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .": "这是迈向自我改进型分析代理的第一步。这篇文章《如果您的数据分析代理能够在请求之间学习，会怎么样？》最初发布在The GitHub Blog上。",
+  "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.": "面向代理、LLM 和 ML 模型的开源 AI 工程平台。MLflow使各种规模的团队都能够调试、评估、监控和优化生产级AI应用程序，同时控制成本并管理对模型和数据的访问。",
+  "Data validation using Python type hints": "使用 Python 类型提示进行数据验证",
+  "Apache Kafka - A distributed event streaming platform": "Apache Kafka - 分布式事件流平台",
+  "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.": "开源、本地优先的 AI 记事本，适用于私人会议。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI，是 Granola 的替代品。",
+  "Secret scanning adds CrowdStrike and GoDaddy detectors": "密钥扫描新增了 CrowdStrike 和 GoDaddy 检测器",
+  "This update expands secret scanning's detection coverage: The post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog .": "本次更新扩展了密钥扫描的检测范围：文章《密钥扫描新增 CrowdStrike 和 GoDaddy 检测器》最初发布于 GitHub 博客。"
 }
