@@ -604,5 +604,10 @@
   "Apache Kafka - A distributed event streaming platform": "Apache Kafka - 分布式事件流平台",
   "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.": "开源、本地优先的 AI 记事本，适用于私人会议。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI，是 Granola 的替代品。",
   "Secret scanning adds CrowdStrike and GoDaddy detectors": "密钥扫描新增了 CrowdStrike 和 GoDaddy 检测器",
-  "This update expands secret scanning's detection coverage: The post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog .": "本次更新扩展了密钥扫描的检测范围：文章《密钥扫描新增 CrowdStrike 和 GoDaddy 检测器》最初发布于 GitHub 博客。"
+  "This update expands secret scanning's detection coverage: The post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog .": "本次更新扩展了密钥扫描的检测范围：文章《密钥扫描新增 CrowdStrike 和 GoDaddy 检测器》最初发布于 GitHub 博客。",
+  "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.": "一种 AI 技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+  "Skills, prompts, and scripts used to build and reproduce Gemini model demos": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
+  "Automations cron trigger and more in Copilot for JetBrains": "Copilot for JetBrains 中的自动化 cron 触发器等功能",
+  "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Blog .": "本次更新带来了内联聊天移交、更多自动化调度选项，以及在 GitHub Copilot for JetBrains 中启动远程会话的新方式。它还增加了MCP诱导支持，并让您……文章“Copilot for JetBrains中的自动化cron触发器及其他功能”最初发布于GitHub博客。",
+  "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI": "AI 代理工具包：统一的 LLM API、代理循环、TUI、编码代理 CLI"
 }
