@@ -623,5 +623,8 @@
   "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong": "Niels Provos谈bcrypt、蜜罐、AI代理以及想象事情如何出错",
   "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .": "bcrypt的联合创作者谈论了在加拿大编写加密代码、黑客马拉松的所谓起源、Google安全浏览、保护人工智能代理、网络安全EDM以及Forge。Niels Provos谈bcrypt、蜜罐、AI代理，以及想象事情如何出错的文章最初发布在The GitHub Blog上。",
   "Coding agents, automation, and Git under the hood: Top blog posts of 2026": "幕后的编码代理、自动化和 Git：2026 年热门博客文章",
-  "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .": "回顾GitHub博客读者在利用代理进行构建和实现繁琐工作自动化时所参考的故事。博文《编码代理、自动化和 Git 的幕后运作：2026 年热门博客文章》最初发布于 GitHub 博客。"
+  "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .": "回顾GitHub博客读者在利用代理进行构建和实现繁琐工作自动化时所参考的故事。博文《编码代理、自动化和 Git 的幕后运作：2026 年热门博客文章》最初发布于 GitHub 博客。",
+  "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.": "Shannon是一款用于Web应用程序和API的AI渗透测试工具。它会分析您的源代码，识别攻击向量，并执行真实的漏洞利用，以便在漏洞进入生产环境之前证明其存在。",
+  "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.": "将 PDF 和 Office 文档等复杂文档转换为 LLM 适用的 Markdown/JSON 格式，供您的 Agentic 工作流使用。",
+  "🕵️‍♂️ Collect a dossier on a person by username from 30K websites": "🕵️‍♂️ 从 3 万个网站上按用户名收集某人的档案"
 }
