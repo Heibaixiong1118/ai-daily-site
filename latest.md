@@ -1,106 +1,111 @@
-每日简报 · AI / 国内 / 世界 / 战争与冲突 · 2027-01-01
+每日简报 · AI / 国内 / 世界 / 战争与冲突 · 2027-01-02
 
 提醒：AIHOT 日报没有成功获取；本次仅显示官方直采内容，聚合站缺失不代表新闻缺失。
 
-1. [GitHub][今日热门][机器翻译] 0x0funky/agent-sprite-forge
-   用途：Agent 的技能可以将请求转化为 2D 游戏画面：角色、动作、地图，现在还可以转化为您可以在浏览器中游玩的完整游戏。 · 语言：Python · 今日新增 1,260 stars
+1. [GitHub][今日热门][机器翻译] physicsdolphin/nv-uefi-unlocker
+   用途：适用于 Windows、Linux、Hackintosh 和所有 EFI 可引导系统的 UEFI 驱动程序前 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清洗器 -> FWSEC/WPR2 -> 签名引导程序 -> 通用任意 PLM 攻击 falcgen 负载。已在大多数 RTX 20、30、40 和 GTX 16 系列上验证。 · 语言：Rust · 今日新增 1,564 stars
    筛选分：86.0/100 · 来源权重10 · 信源靠前 · 近时更新
-   来源：GitHub Trending · 01-01 08:30 · GitHub 今日趋势 · 机器翻译
-   原文：https://github.com/0x0funky/agent-sprite-forge
+   来源：GitHub Trending · 01-02 08:30 · GitHub 今日趋势 · 机器翻译
+   原文：https://github.com/physicsdolphin/nv-uefi-unlocker
 
 2. [GitHub][今日热门][机器翻译] mattpocock/skills
-   用途：真正工程师的技能。直接来自我的.agents目录。 · 语言：Shell · 今日新增 1,489 stars
+   用途：真正工程师的技能。直接来自我的.agents目录。 · 语言：Shell · 今日新增 1,051 stars
    筛选分：84.8/100 · 来源权重10 · 信源靠前 · 近时更新
-   来源：GitHub Trending · 01-01 08:30 · GitHub 今日趋势 · 机器翻译
+   来源：GitHub Trending · 01-02 08:30 · GitHub 今日趋势 · 机器翻译
    原文：https://github.com/mattpocock/skills
 
-3. [GitHub][今日热门][机器翻译] KeygraphHQ/shannon
-   用途：Shannon是一款用于Web应用程序和API的AI渗透测试工具。它会分析您的源代码，识别攻击向量，并执行真实的漏洞利用，以便在漏洞进入生产环境之前证明其存在。 · 语言：TypeScript · 今日新增 207 stars
+3. [GitHub][今日热门][机器翻译] firecrawl/firecrawl
+   用途：Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的万物图书馆Alexandria。 · 语言：TypeScript · 今日新增 909 stars
    筛选分：83.6/100 · 来源权重10 · 信源靠前 · 近时更新
-   来源：GitHub Trending · 01-01 08:30 · GitHub 今日趋势 · 机器翻译
-   原文：https://github.com/KeygraphHQ/shannon
+   来源：GitHub Trending · 01-02 08:30 · GitHub 今日趋势 · 机器翻译
+   原文：https://github.com/firecrawl/firecrawl
 
-4. [GitHub][近日关注][值得关注] ccch1mneyyy/dsh-Go
-   用途：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 · 语言：Dart · 本周新增 13,294 stars
-   筛选分：69.1/100 · 来源权重9 · 近时更新 · 近期关注最高
-   来源：GitHub Weekly Trending · 01-01 08:30 · GitHub 本周趋势
-   原文：https://github.com/ccch1mneyyy/dsh-Go
+4. [GitHub][近日关注][机器翻译] BitterSecurity/Decepticon
+   用途：用于红队的自主黑客代理 · 语言：Python · 本周新增 9,949 stars · 近30天Release资产下载 4,007
+   筛选分：82.7/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载4,007
+   来源：GitHub Weekly Trending · 01-02 08:30 · GitHub 本周趋势 · 机器翻译
+   原文：https://github.com/BitterSecurity/Decepticon
 
 5. [GitHub][下载最高][机器翻译] Panniantong/Agent-Reach
-   用途：让您的 AI 代理拥有“眼睛”，能够“看到”整个互联网。阅读和搜索 Twitter、Reddit、YouTube、GitHub、哔哩哔哩、小红书——一个 CLI，零 API 费用。 · 语言：Python · 本周新增 8,475 stars · 近30天Release资产下载 194,238
-   筛选分：84.7/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载194,238
-   来源：GitHub Weekly Trending · 01-01 08:30 · GitHub 本周趋势 · 机器翻译
+   用途：让您的 AI 代理拥有“眼睛”，能够“看到”整个互联网。阅读和搜索 Twitter、Reddit、YouTube、GitHub、哔哩哔哩、小红书——一个 CLI，零 API 费用。 · 语言：Python · 本周新增 8,655 stars · 近30天Release资产下载 203,740
+   筛选分：83.5/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载203,740
+   来源：GitHub Weekly Trending · 01-02 08:30 · GitHub 本周趋势 · 机器翻译
    原文：https://github.com/Panniantong/Agent-Reach
 
-6. [GitHub][官方更新][机器翻译] 幕后的编码代理、自动化和 Git：2026 年热门博客文章
-   回顾GitHub博客读者在利用代理进行构建和实现繁琐工作自动化时所参考的故事。博文《编码代理、自动化和 Git 的幕后运作：2026 年热门博客文章》最初发布于 GitHub 博客。
-   筛选分：75.6/100 · 来源权重8 · 信源靠前
-   原文标题：Coding agents, automation, and Git under the hood: Top blog posts of 2026
-   来源：GitHub Blog · 12-31 00:00 · GitHub 官方博客 · 机器翻译
-   原文：https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/
+6. [GitHub][本周热门][机器翻译] 0x0funky/agent-sprite-forge
+   用途：制作2D游戏资源的Agent技能：像素风角色、精灵图集、角色动画、瓦片地图、特效以及您可以在浏览器中游玩的完整游戏。一款适用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，可导出到 Godot、Unity 和 Tiled。 · 语言：Python · 本周新增 9,273 stars · 近30天Release资产下载 1,103
+   筛选分：87.5/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载1,103
+   来源：GitHub Weekly Trending · 01-02 08:30 · GitHub 本周趋势 · 机器翻译
+   原文：https://github.com/0x0funky/agent-sprite-forge
 
-7. [GitHub][本周热门][机器翻译] kalil0321/reverse-api-engineer
-   用途：将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。 · 语言：Python · 本周新增 7,424 stars · 近30天Release资产下载 895
-   筛选分：84.1/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载895
-   来源：GitHub Weekly Trending · 01-01 08:30 · GitHub 本周趋势 · 机器翻译
-   原文：https://github.com/kalil0321/reverse-api-engineer
-
-8. [GitHub][本周热门][重要] Thysrael/Horizon
-   用途：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 · 语言：Python · 本周新增 8,402 stars
-   筛选分：83.5/100 · 来源权重9 · 信源靠前 · 近时更新
-   来源：GitHub Weekly Trending · 01-01 08:30 · GitHub 本周趋势
-   原文：https://github.com/Thysrael/Horizon
-
-9. [GitHub][今日热门][机器翻译] opendatalab/MinerU
-   用途：将 PDF 和 Office 文档等复杂文档转换为 LLM 适用的 Markdown/JSON 格式，供您的 Agentic 工作流使用。 · 语言：Python · 今日新增 968 stars
-   筛选分：82.4/100 · 来源权重10 · 信源靠前 · 近时更新
-   来源：GitHub Trending · 01-01 08:30 · GitHub 今日趋势 · 机器翻译
+7. [GitHub][本周热门][机器翻译] opendatalab/MinerU
+   用途：将 PDF 和 Office 文档等复杂文档转换为 LLM 适用的 Markdown/JSON 格式，供您的 Agentic 工作流使用。 · 语言：Python · 本周新增 5,320 stars · 近30天Release资产下载 1,562
+   筛选分：85.1/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载1,562
+   来源：GitHub Weekly Trending · 01-02 08:30 · GitHub 本周趋势 · 机器翻译
    原文：https://github.com/opendatalab/MinerU
 
-10. [GitHub][今日热门][机器翻译] soxoj/maigret
-   用途：🕵️‍♂️ 从 3 万个网站上按用户名收集某人的档案 · 语言：Python · 今日新增 152 stars
-   筛选分：81.2/100 · 来源权重10 · 信源靠前 · 近时更新
-   来源：GitHub Trending · 01-01 08:30 · GitHub 今日趋势 · 机器翻译
-   原文：https://github.com/soxoj/maigret
+8. [GitHub][本周热门][机器翻译] kalil0321/reverse-api-engineer
+   用途：将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。 · 语言：Python · 本周新增 7,012 stars · 近30天Release资产下载 976
+   筛选分：82.9/100 · 来源权重9 · 信源靠前 · 近时更新 · Release下载976
+   来源：GitHub Weekly Trending · 01-02 08:30 · GitHub 本周趋势 · 机器翻译
+   原文：https://github.com/kalil0321/reverse-api-engineer
 
-11. [国内][政策][重要] 广州南沙：以规则衔接探路粤港澳制度融合
-   中新社广州12月31日电 (记者 王坚)广州粤港澳大湾区研究院研究员朱元冰2026年12月31日接受中新社记者专访时表示，此次中国国务院办公厅发函同意南沙相关的重大规划，进一步凸显南沙独特战略定位，为深化粤港澳协同合作指明方向。
-   筛选分：86.0/100 · 来源权重6 · 近时更新 · 关键词：重大、规划、国务院 · 国内类别：policy
-   来源：中新网 财经 · 12-31 20:21 · 中国新闻网财经新闻
-   原文：https://www.chinanews.com.cn/cj/2026/12-31/10758181.shtml
+9. [GitHub][今日热门][机器翻译] t8y2/motty
+   用途：在一个原生窗口中提供 SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP — Viva 上的 Go 桌面应用，无需 Webview。还可以通过 Docker 在浏览器中运行。 · 语言：Go · 今日新增 124 stars
+   筛选分：82.4/100 · 来源权重10 · 信源靠前 · 近时更新
+   来源：GitHub Trending · 01-02 08:30 · GitHub 今日趋势 · 机器翻译
+   原文：https://github.com/t8y2/motty
 
-12. [国内][综合][多源热点] 全国人民代表大会常务委员会关于召开第十四届全国人民代表大会第五次会议的决定
-   筛选分：89.9/100 · 来源权重10 · 信源靠前 · 关键词：会议 · 国内类别：other · 多源交叉2家
-   来源：中国政府网 要闻 · 12-31 08:00 · 中国政府网
-   原文：https://www.gov.cn/yaowen/liebiao/202612/content_7090319.htm
+10. [GitHub][本周热门][重要] Thysrael/Horizon
+   用途：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 · 语言：Python · 本周新增 7,767 stars
+   筛选分：82.3/100 · 来源权重9 · 信源靠前 · 近时更新
+   来源：GitHub Weekly Trending · 01-02 08:30 · GitHub 本周趋势
+   原文：https://github.com/Thysrael/Horizon
 
-13. [世界][高重要度] 打着安全旗号筑技术壁垒 美国AI巨头霸权行径遭遇开源浪潮抵制
-   中国日报网12月31日电 一家科技公司张口闭口谈论“人工智能(AI)安全”，转头却忙着给自己构筑技术护城河，这样的矛盾大戏正在美国AI巨头安特罗匹克(Anthropic)身上上演。近期，该公司宣布下一代Claude Opus模型将限制外部用户开展大模型预训练、前沿生物、密码学等方向研究，但这套“禁令”并不适用于其内部模型。如此明显的双标操作，在全球AI圈掀起巨大争议，也撕下了所谓“人类守护者”的虚伪面具。
-   筛选分：90.6/100 · 来源权重7 · 信源靠前 · 近时更新 · 关键词：科技、人工智能、安全
-   来源：中新网 世界 · 12-31 22:04 · 中国新闻网国际新闻
-   原文：https://www.chinanews.com.cn/gj/2026/12-31/10758249.shtml
+11. [国内][政策][重要] 全球媒体聚焦丨外媒关注习近平主席新年贺词：展现经济韧性与科技自信
+   新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。国际媒体纷纷刊播转载，重点关注中国经济的韧性、人工智能领域的突破，以及大国外交与国际合作新动向，普遍认为贺词传递出中国对未来发展的信心。
+   筛选分：85.5/100 · 来源权重6 · 近时更新 · 关键词：中央、经济、科技 · 国内类别：policy
+   来源：中新网 国内 · 01-01 17:43 · 中国新闻网国内新闻
+   原文：https://www.chinanews.com.cn/gn/2027/01-01/10758467.shtml
 
-14. [世界][高重要度] 世卫组织通报中国新疆3例中东呼吸综合征病例：1例死亡，感染源尚不明确
-   世界卫生组织周四发布最新一期《疾病暴发通报》，介绍中国新疆乌鲁木齐报告的3例中东呼吸综合征冠状病毒感染病例的调查进展。
-   筛选分：93.0/100 · 来源权重9 · 信源靠前 · 近时更新 · 关键词：死亡、发布
+12. [国内][政策][重要] “在新的长征路上奋力创造新的辉煌”——以习近平同志为核心的党中央“十五五”开局之年治国理政纪实
+   筛选分：81.7/100 · 来源权重10 · 信源靠前 · 关键词：中央 · 国内类别：policy
+   来源：中国政府网 要闻 · 01-01 08:00 · 中国政府网
+   原文：https://www.gov.cn/yaowen/liebiao/202701/content_7090340.htm
+
+13. [国内][政策][重要] 加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响
+   中国国际电视台(CGTN)开播10周年之际，习近平总书记致信祝贺，向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候，并对加强国际传播能力建设提出殷切期望。总书记的贺信在中央广播电视总台广大干部职工和外国专家、友人中引发热烈反响。
+   筛选分：80.0/100 · 来源权重6 · 信源靠前 · 近时更新 · 关键词：中央 · 国内类别：policy
+   来源：中新网 国内 · 01-01 21:59 · 中国新闻网国内新闻
+   原文：https://www.chinanews.com.cn/gn/2027/01-01/10758756.shtml
+
+14. [国内][财经][重要] 美《2026年网联汽车安全法案》成法 中国机电商会：严重关切、坚决反对
+   12月30日，美方将《2026年网联汽车安全法案》签署成法。该法以“国家安全”为名，行产业保护之实，对中国网联汽车及相关软硬件企业设置系统性市场准入壁垒。中国机电产品进出口商会对此表示严重关切和坚决反对。
+   筛选分：79.0/100 · 来源权重6 · 信源靠前 · 近时更新 · 关键词：市场、安全 · 国内类别：economy
+   来源：中新网 财经 · 01-01 20:43 · 中国新闻网财经新闻
+   原文：https://www.chinanews.com.cn/cj/2027/01-01/10758732.shtml
+
+15. [世界][重要] 伊拉克首都巴格达传出爆炸声
+   新华社巴格达1月2日电(记者王泽宇 李军)据伊拉克媒体2日凌晨报道，伊拉克首都巴格达传出爆炸声。
+   筛选分：88.0/100 · 来源权重7 · 信源靠前 · 近时更新 · 关键词：爆炸
+   来源：中新网 世界 · 01-02 08:12 · 中国新闻网国际新闻
+   原文：https://www.chinanews.com.cn/gj/2027/01-02/10758812.shtml
+
+16. [世界][高重要度] 【世界进行时】2026年12月31日
+   本期要点：联合国安理会紧急审议美国对古巴发动军事打击；古特雷斯秘书长结束十年任期，正式告别联合国；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。
+   筛选分：100.0/100 · 来源权重9 · 信源靠前 · 关键词：紧急、冲突、危机
    来源：联合国新闻 中文 · 12-31 20:00 · 联合国新闻
-   原文：https://news.un.org/feed/view/zh/story/2026/12/1143436
+   原文：https://news.un.org/feed/view/zh/story/2026/12/1143441
 
-15. [世界][重要] 美出口管制法案损人害己
-   美国东部时间12月21日，美国国会审议通过《2026年出口管制现代化法案》。这项法案，整合了《硬件技术控制多边协同法案》《人工智能监管法案》《芯片安全法案》《阻止美国人工智能被窃取法案》以及《2018年出口管制改革法》修订法案等内容。
-   筛选分：87.5/100 · 来源权重7 · 近时更新 · 关键词：监管、人工智能、芯片
-   来源：中新网 世界 · 12-31 14:35 · 中国新闻网国际新闻
-   原文：https://www.chinanews.com.cn/gj/2026/12-31/10757913.shtml
+17. [战争与冲突][高重要度] 伊朗武装部队已向敌方目标发射导弹
+   当地时间1月2日，伊朗国家电视台称伊朗武装部队已向敌方目标发射导弹。(总台记者 李健南)
+   筛选分：91.1/100 · 来源权重7 · 信源靠前 · 近时更新 · 关键词：导弹、发射
+   来源：中新网 世界 · 01-02 07:15 · 中国新闻网国际新闻
+   原文：https://www.chinanews.com.cn/gj/2027/01-02/10758807.shtml
 
-16. [战争与冲突][重要] 沙特拦截一枚弹道导弹 也门政府军对胡塞武装发动48次空袭
-   中新社北京12月31日电 综合消息：也门胡塞武装31日称，继续对沙特阿拉伯发动打击，对红海沿岸港口发出威胁警告。沙特主导的多国联军当天通报称，拦截并摧毁一枚胡塞武装向利雅得发射的弹道导弹。
-   筛选分：87.9/100 · 来源权重7 · 近时更新 · 关键词：空袭、导弹、发射
-   来源：中新网 世界 · 12-31 16:37 · 中国新闻网国际新闻
-   原文：https://www.chinanews.com.cn/gj/2026/12-31/10757996.shtml
-
-17. [战争与冲突][高重要度] 联合国人权高专敦促俄乌双方全面遵守新年停火协议
+18. [战争与冲突][重要] 联合国人权高专敦促俄乌双方全面遵守新年停火协议
    联合国人权事务高级专员蒂尔克周四敦促俄罗斯和乌克兰充分遵守于前一晚深夜生效的新年停火协议，确保协议为平民带来迫切需要的喘息之机。
-   筛选分：93.4/100 · 来源权重9 · 信源靠前 · 近时更新 · 关键词：停火
+   筛选分：88.2/100 · 来源权重9 · 信源靠前 · 关键词：停火
    来源：联合国新闻 中文 · 12-31 20:00 · 联合国新闻
    原文：https://news.un.org/feed/view/zh/story/2026/12/1143438
 
@@ -115,22 +120,21 @@
 - OpenAI News：正常 · 48小时内无新内容
 - Google DeepMind Blog：正常 · 48小时内无新内容
 - NVIDIA Developer Blog：正常 · 48小时内无新内容
-- GitHub Trending：正常 · 48小时内 11 条
+- GitHub Trending：正常 · 48小时内 15 条
 - GitHub Weekly Trending：正常 · 48小时内 14 条
 - GitHub Changelog：正常 · 48小时内无新内容
-- GitHub Blog：正常 · 48小时内 1 条
-- 中国政府网 要闻：正常 · 48小时内 37 条
+- GitHub Blog：正常 · 48小时内无新内容
+- 中国政府网 要闻：正常 · 48小时内 8 条
 - 中新网 国内：正常 · 48小时内 30 条
 - 中新网 财经：正常 · 48小时内 30 条
-- 中新网 滚动：正常 · 48小时内 30 条
+- 中新网 滚动：正常 · 48小时内 28 条
 - 中新网 世界：正常 · 48小时内 30 条
-- The Guardian China：正常 · 48小时内 5 条
-- BBC World：正常 · 48小时内 37 条
-- 联合国新闻 中文：正常 · 48小时内 14 条
+- The Guardian China：正常 · 48小时内 8 条
+- BBC World：正常 · 48小时内 32 条
+- 联合国新闻 中文：正常 · 48小时内 7 条
 - GitHub 下载热度：已核对 8 个项目
-- 多源交叉：17 条获得重要性加成
-- 质量门槛：保留 17/30 条
-- 中文翻译：成功 8 条
+- 质量门槛：保留 18/30 条
+- 中文翻译：成功 9 条
 
 在线版：https://heibaixiong1118.github.io/ai-daily-site/
 AIHOT 日报页：https://aihot.news/daily
